@@ -16,5 +16,11 @@ It is very easy to use git.
 
 **Cons**
 * _In case your hard disk is damaged or due to some reason you lose your files you can't recover them_
+
+* _to overcome the issues came a new system named **Centralised Version Control System**_
+
+
+
 ### Centralized Version Control System (CVCS)
+
 ### Distributed Version Control System (DVCS)
