@@ -3,4 +3,4 @@ Welcome to the Notes wiki!
 _in this repository we aim to help new programmers in every possible way_
 
 # contents. 
-* 
+* [Python](https://github.com/manoharthakur-oss/Notes/wiki/Python)
