@@ -6,6 +6,15 @@ _you can simply understand that git is an open source software which helps progr
 It is very easy to use git.
 
 ## first of all let us know about history of Version Control System (VCS)
+
+* _Earlier it was very difficult for programmers to collaborate all around the world_
+* _to solve this problem **someone** introduced a new method called **Localised Version Control System**_
+
 ### Local Version Control System (LVCS)
+**pros**
+* _LVCS was a simple program that can save our code and track changes and save related information at local level_
+
+**Cons**
+* _In case your hard disk is damaged or due to some reason you lose your files you can't recover them_
 ### Centralized Version Control System (CVCS)
 ### Distributed Version Control System (DVCS)
