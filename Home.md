@@ -1,6 +1,6 @@
 Welcome to the Notes wiki!
-### welcome to programming notes
+# welcome to programming notes
 _in this repository we aim to help new programmers in every possible way_
 
-# contents. 
+### contents. 
 * [Python](https://github.com/manoharthakur-oss/Notes/wiki/Python)
