@@ -10,5 +10,3 @@ _in this repository we aim to help new programmers in every possible way._
 
 
 
-
-You can help to improve this page. 
