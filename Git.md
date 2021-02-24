@@ -24,3 +24,7 @@ It is very easy to use git.
 ### Centralized Version Control System (CVCS)
 
 ### Distributed Version Control System (DVCS)
+
+##Github
+_Github is a hosting platform for git. As not all people can afford a server therefore websites like GitHub and Bitbucket provide hosting services to remote repositories ._
+Use _``` ```_ for multiple line codes
