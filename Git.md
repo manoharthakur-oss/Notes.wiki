@@ -30,4 +30,4 @@ It is very easy to use git.
 
 ## Github
 _Github is a hosting platform for git. As not all people can afford a server therefore websites like GitHub and Bitbucket provide hosting services to remote repositories ._
-Use _``` ```_ for multiple line codes
+Use (```) both sides of code for multiple line codes
